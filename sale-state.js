@@ -8,8 +8,8 @@
 
 // MEGURI ticket sales close at the end of 2026-08-13 JST.
 var MEGURI_DEADLINE = new Date("2026-08-14T00:00:00+09:00");
-// The listed appearances (8/15, 8/16) are over after this.
-var EVENTS_END = new Date("2026-08-17T00:00:00+09:00");
+// The listed appearance (2027-02-27, 都内某所のティザー) is over after this.
+var EVENTS_END = new Date("2027-02-28T00:00:00+09:00");
 
 // Preview helper: ?now=2026-08-14 renders the page as if it were that date, so
 // the later states can be checked before they go live. Display only.
