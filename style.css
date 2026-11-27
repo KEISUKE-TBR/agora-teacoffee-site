@@ -1717,3 +1717,18 @@ circle.hero__light[opacity] { animation-name: lightTwinkleGlow; }
 @media (prefers-reduced-motion: reduce) {
   .hero__light { animation: none; }
 }
+
+/* ============ クリスマス限定ギフトセット（HOLIDAY期間の特設） ============
+   #autumn と同じ型だが、深緑カードが2つ続くと境目が消えるので、こちらは紙の面で見せる */
+.xmas { background: var(--paper); }
+/* 価格が2段（2個／4個）あるので、1行の .autumn__price ではなく専用の組みにする */
+.xmas__price {
+  margin: 0 0 14px;
+  font-family: var(--font-num); font-weight: 600;
+  font-size: 1.15rem; line-height: 1.7; color: var(--ink);
+}
+.xmas__price span {
+  display: block; margin-top: 2px;
+  font-family: var(--font-sans); font-weight: 400;
+  font-size: var(--fs-note); color: var(--ink-soft);
+}
